@@ -6,7 +6,6 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import tech.yaowen.myapplication.ui.theme.MyApplicationTheme
 import tech.yaowen.cmpapplication.App
 
 class MainActivity : ComponentActivity() {
